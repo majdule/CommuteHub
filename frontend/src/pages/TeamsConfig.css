@@ -1,0 +1,30 @@
+.teams-config-page h1 {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.teams-config-page .card {
+  margin-bottom: 1.5rem;
+}
+
+.teams-config-page ol,
+.teams-config-page ul {
+  margin-left: 1.25rem;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.8;
+}
+
+.teams-config-page code {
+  background: var(--color-bg);
+  padding: 0.125rem 0.375rem;
+  border-radius: 4px;
+  font-size: 0.8125rem;
+}
+
+.note {
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}

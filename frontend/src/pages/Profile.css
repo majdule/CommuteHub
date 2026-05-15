@@ -1,0 +1,167 @@
+.profile-page h1 {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.profile-form input {
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+}
+
+.profile-details p {
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.vehicle-add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.vehicle-form-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.vehicle-form-fields input {
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.8125rem;
+}
+
+.ev-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.vehicle-list {
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.vehicle-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.vehicle-item:last-child {
+  border-bottom: none;
+}
+
+.vehicle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.vehicle-meta {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.ev-badge {
+  display: inline-block;
+  background: var(--color-eco-green);
+  color: white;
+  font-size: 0.625rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 1px 5px;
+  border-radius: 3px;
+  margin-top: 0.125rem;
+  width: fit-content;
+}
+
+.vehicle-edit {
+  width: 100%;
+}
+
+.vehicle-actions {
+  display: flex;
+  gap: 0.375rem;
+}
+
+.btn-sm {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.btn-sm-danger {
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+}
+
+.sustainability-stats {
+  display: flex;
+  gap: 2rem;
+}
+
+.sust-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.sust-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-eco-green);
+}
+
+.btn-primary {
+  background: var(--color-primary-light);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: var(--color-border);
+  color: var(--color-text);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  border: none;
+  cursor: pointer;
+}

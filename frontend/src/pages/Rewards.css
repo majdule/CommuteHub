@@ -1,0 +1,108 @@
+.rewards-page {
+  position: relative;
+}
+
+.rewards-page h1 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.points-balance {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+}
+
+.points-balance strong {
+  color: var(--color-eco-green);
+}
+
+.rewards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.reward-card {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.reward-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.points-cost {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-eco-green);
+  margin-bottom: 1rem;
+}
+
+.reward-card button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.redemption-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.redemption-table th {
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 2px solid var(--color-border);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.redemption-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.badge-pending { background: var(--color-warning); }
+.badge-approved { background: var(--color-primary-light); }
+.badge-fulfilled { background: var(--color-success); }
+.badge-rejected { background: var(--color-danger); }
+
+.toast {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: slideIn 0.25s ease-out;
+}
+
+.toast-success {
+  background: #f0fff4;
+  color: #276749;
+  border: 1px solid #c6f6d5;
+}
+
+.toast-error {
+  background: #fff5f5;
+  color: #9b2c2c;
+  border: 1px solid #fed7d7;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,80 @@
+.dashboard h1 {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.empty-state {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+
+.gauge {
+  height: 24px;
+  background: var(--color-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.gauge-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-eco-green), var(--color-warning));
+  border-radius: 12px;
+  transition: width 0.3s ease;
+}
+
+.gauge-label {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.alert {
+  margin-top: 0.5rem;
+  color: var(--color-danger);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.eco-stats {
+  display: flex;
+  gap: 2rem;
+}
+
+.eco-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.eco-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-eco-green);
+}
+
+.eco-label {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}

@@ -1,0 +1,34 @@
+{
+  "name": "@commutehub/backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint src/",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@commutehub/shared": "*",
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "helmet": "^8.0.0",
+    "socket.io": "^4.8.1",
+    "pg": "^8.13.1",
+    "kysely": "^0.27.5",
+    "zod": "^3.24.2",
+    "ioredis": "^5.5.0",
+    "@azure/msal-node": "^2.16.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^22.12.0",
+    "@types/pg": "^8.11.11",
+    "eslint": "^9.19.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.4"
+  }
+}
